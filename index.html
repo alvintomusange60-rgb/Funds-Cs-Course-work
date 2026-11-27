@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Help Desk</title>
+
+  <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css"
+    />
+
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body class="bg-blue-500 min-h-screen px-4 py-6 h-screen flex flex-col items-center justify-center">
+  <div class="w-full max-w-2xl bg-white rounded-xl shadow-lg overflow-hidden  ">
+    
+    <header class="bg-slate-900 text-white px-6 py-4 flex flex-wrap items-center justify-between gap-4">
+      <h1 class="text-xl font-bold flex items-center gap-2">
+        <i class="ph ph-headset text-blue-400 text-2xl"></i>
+        Campus Help Desk
+      </h1>
+      <nav class="flex items-center gap-5 text-sm">
+        <a href="#home" class="hover:text-blue-300 transition">Home</a>
+        <a href="#submit" class="hover:text-blue-300 transition">Submit Ticket</a>
+        <a href="#faq" class="hover:text-blue-300 transition">FAQ</a>
+      </nav>
+    </header>
+
+  <main class=" border-x-50px p-6 sm:p-8 ">
+    <form id="helpForm" class="flex flex-col gap-5" novalidate>
+      <div class="form-group">
+        <label for="email">Student Email:</label>
+        <input type="email" id="email" name="email" placeholder="student@university.edu" required>
+      </div>
+
+      <div class="form-group flex items centre ">
+        <label for="issue">Describe Your Issue:</label>
+        <textarea id="issue" name="issue" rows="4" placeholder="Enter at least 10 characters..."></textarea>
+      </div>
+
+      <button 
+          type="submit" 
+          class="w-full sm:w-auto self-end bg-blue-600 hover:bg-blue-700 text-white font-medium px-6 py-2.5 rounded-lg transition cursor-pointer"
+        >
+          Submit Request
+        </button>
+      
+      <!-- Element that displays feedback/error messages -->
+      <p id="feedbackMessage" aria-live="polite"></p>
+    </form>
+  </main>
+
+  </div>
+  <script src="index.js"></script>
+</body>
+</html>
